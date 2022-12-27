@@ -20,6 +20,13 @@ I do not use LaTeX because it is quite wordy, its source code is hard to read, a
 
 If you want to see how to make use of Microsoft Word's equation editor, click [here](https://github.com/ICPRplshelp/Quick-word-to-LaTeX-4/wiki/Microsoft-Word-Equation-Syntax). If you find MS Word's equation editor useful and want to copy equations written there to Markdown or LaTeX without using Pandoc, use [this tool](https://icprplshelp.github.io/text-amender/) (it has a very specific use case -- for single line equations, you probably don't need this).
 
+## How to paste images in Markdown without clogging up files
+
+On Github, pasting images creates an attachment that is uploaded on Github's servers. But most of the time, you aren't editing directly on Github. For cases like these, I would
+
+- upload or paste the image on a private Discord channel (make sure the channel is used exclusively for storing images, and doesn't contain any sensitive information)
+- copy the image link and put it into Markdown. The syntax for Markdown images is `![Caption](image link)`.
+
 ## Converting from MS Word to LaTeX
 
 I use [this tool](https://github.com/ICPRplshelp/Quick-word-to-LaTeX-4/) to convert Microsoft Word documents to LaTeX. I've been working on this tool for over a year, and I started working on it when I was relatively new to programming, so it might not be the cleanest thing I've ever written. It still works, and that's all that matters.
